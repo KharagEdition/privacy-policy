@@ -19,149 +19,195 @@
         .section { margin: 20px 0; padding: 15px; background: #f8f9fa; border-radius: 8px; }
         ul { margin: 10px 0; padding-left: 20px; }
         li { margin: 8px 0; }
+        table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 0.95em; }
+        th, td { border: 1px solid #d5dbe0; padding: 8px 10px; text-align: left; vertical-align: top; }
+        th { background: #eef2f5; }
         .contact { background: #e3f2fd; padding: 20px; border-radius: 8px; margin-top: 30px; }
         .effective-date { color: #666; font-size: 0.9em; }
-        .update { background: #d4edda; padding: 10px; border-radius: 5px; margin: 20px 0; }
     </style>
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <p class="effective-date"><strong>Last Updated:</strong> February 24, 2026</p>
-    <p class="effective-date"><strong>Effective Date:</strong> February 24, 2026</p>
+    <p class="effective-date"><strong>Last Updated:</strong> December 19, 2026</p>
+    <p class="effective-date"><strong>Effective Date:</strong> December 19, 2026</p>
+
+    <p>This policy explains what <strong>Kharag Edition</strong> ("we", "us") collects when you use <strong>Yigly Checker</strong>:
+    the apps for iPhone, iPad and Android, the Yigly keyboard, and the website at yigly.app. It says what we do with it, who else
+    sees it, how long we keep it, and how you can delete it.</p>
 
     <div class="highlight">
-        <strong> IMPORTANT: Accessibility Service Disclosure</strong><br>
-        This privacy policy specifically addresses our use of the Android Accessibility Service.
-        Please read this section carefully to understand how your data is handled.
-    </div>
-
-    <div class="section">
-        <h2>1. Accessibility Service Usage</h2>
-        <p><strong>Yigly Checker</strong> uses the Android Accessibility Service to provide intelligent writing assistance across all applications on your device.</p>
-
-        <h3>1.1 What Data We Collect</h3>
+        <strong>In short</strong>
         <ul>
-            <li><strong>Text Content:</strong> When you explicitly use our service, we read text from the active text field you are typing in</li>
-            <li><strong>Screen Context:</strong> We identify the active text field to provide context-aware suggestions</li>
-            <li><strong>User Account:</strong> Your email address (required for service authentication via Firebase)</li>
-        </ul>
-
-        <h3>1.2 What We DO NOT Collect</h3>
-        <ul>
-            <li> We do NOT collect passwords or credit card information</li>
-            <li> We do NOT access your photos, videos, or files</li>
-            <li> We do NOT read your notifications or messages without your explicit action</li>
-            <li> We do NOT track your location or device information beyond what's necessary for the service</li>
-            <li> We do NOT sell your data to third parties</li>
-            <li> We do NOT use your data for advertising purposes</li>
-        </ul>
-
-        <h3>1.3 How Your Data is Processed</h3>
-        <p>Text that you explicitly select for enhancement is:</p>
-        <ol>
-            <li><strong>Encrypted</strong> using industry-standard SSL/TLS encryption</li>
-            <li><strong>Transmitted</strong> to our secure AI servers (Google Gemini API)</li>
-            <li><strong>Processed</strong> to generate grammar corrections, tone adjustments, or translations</li>
-            <li><strong>Returned</strong> as suggestions to you</li>
-            <li><strong>Not stored</strong> on our servers after processing</li>
-        </ol>
-    </div>
-
-    <div class="section">
-        <h2>2. Data Retention</h2>
-        <ul>
-            <li><strong>Processed Text:</strong> NOT stored on our servers after processing is complete</li>
-            <li><strong>User Account:</strong> Stored securely in Firebase Authentication</li>
-            <li><strong>Documents:</strong> If you choose to save documents, they are stored in your personal user account in Firebase Firestore</li>
-            <li><strong>User Preferences:</strong> Language, theme, and settings are stored locally on your device</li>
+            <li>You need an account to use the checking, rewriting and translating features. We keep your name, email address and account ID.</li>
+            <li>When you check, rewrite, humanize or translate text, that text is sent to our servers and to AI providers to produce the answer. We may keep it, encrypted, to keep the service safe and to improve it.</li>
+            <li>Text is used to train AI only while <em>Help improve Yigly</em> is on. It starts on for adults and is always off for people under 18. You can turn it off at any time.</li>
+            <li>We do not sell your data and we do not use it for advertising or to track you across other companies' apps and websites.</li>
+            <li>You can delete your account and its data yourself, inside the app or on yigly.app/delete-account.</li>
         </ul>
     </div>
 
     <div class="section">
-        <h2>3. Data Security</h2>
-        <p>We implement multiple layers of security to protect your information:</p>
+        <h2>1. What we collect</h2>
+        <table>
+            <tr><th>What</th><th>Details</th><th>Why</th></tr>
+            <tr>
+                <td>Account</td>
+                <td>Your name, email address and an account ID. You sign in with Google or with an email address and password, through Firebase Authentication (Google). We never see your Google password, and your password is stored by Firebase, not by us.</td>
+                <td>To create and secure your account and to sign you in.</td>
+            </tr>
+            <tr>
+                <td>Your text and its results</td>
+                <td>The text you write with Yigly while you are signed in (in the keyboard, with Allow Full Access, or in the editor), the mistakes found, the text you ask Yigly to rewrite, change in tone, humanize or translate, the answer, and the options you chose.</td>
+                <td>To check it and give you the answer, to keep the service safe, and to improve it (see sections 2 to 4).</td>
+            </tr>
+            <tr>
+                <td>Things you save</td>
+                <td>Documents, your personal dictionary (which can include people's names), your own tones, grammar notes and assistants, and your writing preferences.</td>
+                <td>To provide those features on all your devices.</td>
+            </tr>
+            <tr>
+                <td>About you (optional)</td>
+                <td>Age group, gender, country, occupation, level of Tibetan, and where you heard about Yigly. You choose whether to answer.</td>
+                <td>To tailor Yigly and to understand who uses it.</td>
+            </tr>
+            <tr>
+                <td>Reports and feedback</td>
+                <td>Ratings and reports you send, with the text you reported and your comment.</td>
+                <td>To fix problems and improve answers.</td>
+            </tr>
+            <tr>
+                <td>Usage and device</td>
+                <td>Which screens and features you use (never the text you write), your device model, operating system and app version, and a random ID for the app on your device and for each session.</td>
+                <td>To run and improve the apps, and to measure how they are used.</td>
+            </tr>
+            <tr>
+                <td>Approximate location</td>
+                <td>Your country, region and city, worked out on our server from your IP address. We do not use GPS or any location feature of your phone. We also keep the IP address itself for security and abuse prevention.</td>
+                <td>Safety, fraud and abuse prevention, and analytics.</td>
+            </tr>
+            <tr>
+                <td>Purchases</td>
+                <td>If you buy a Starter or Premium plan in the iPhone app, Apple takes the payment and we never see your card or payment details. We receive which plan you have and when it ends. Our subscription provider RevenueCat receives your Yigly account ID and the purchase and device details needed to check the plan.</td>
+                <td>To give you the plan you paid for and to restore it.</td>
+            </tr>
+        </table>
+        <p>If you tell us a person's name, an email or another detail while writing to support, we keep it to answer you.</p>
+    </div>
+
+    <div class="section">
+        <h2>2. How your text is processed</h2>
+        <p>While you are signed in, your text is sent over an encrypted connection (TLS) to our server to be checked. When you use a rewriting, tone, humanizing or translating feature, or an AI check, our server sends it on to an AI provider that writes the answer. The providers we use are <strong>OpenRouter</strong> (which passes your text to the company that hosts the AI model, which may be in another country) and <strong>Google (Gemini)</strong>. Those providers process the text to answer us, under their own terms. We choose providers and models from time to time, and we update this page when the list changes.</p>
+        <p>Grammar rules for Tibetan also run on your own device, and a few results come from rules on our server rather than from AI.</p>
+        <p>AI answers can be wrong. Review them before you use them.</p>
+            </div>
+
+    <div class="section">
+        <h2>3. Keeping text and improving Yigly</h2>
         <ul>
-            <li> <strong>Encryption:</strong> All data is encrypted in transit using SSL/TLS</li>
-            <li> <strong>Secure Storage:</strong> User credentials are encrypted using AndroidX Security Crypto</li>
-            <li> <strong>Authentication:</strong> Firebase Authentication with secure token management</li>
-            <li> <strong>API Security:</strong> Secure API endpoints with token-based authentication</li>
+            <li><strong>Kept text.</strong> While you are signed in, Yigly keeps the text it checks and its results, to improve the service and keep it safe. This happens also when "Show mistakes as I type" is off, because the AI tools store the text they are given. The copy we store for safety and research is encrypted, and we never sell it. It is kept until you delete your account.</li>
+            <li><strong>Help improve Yigly.</strong> Only text that Yigly checks while this setting is on is used to train and evaluate AI. It starts on for adults (18 and over) and is always off for people under 18. Find it in the app, in Profile &amp; plan under Privacy and data. Turning it off stops this for new checks. It does not remove text already stored; delete your account to remove it.</li>
+            <li><strong>Help improve the app.</strong> When on, usage events carry your account ID and details such as age group and country. When off, or if you are under 18, they are stored without anything that links them to you.</li>
+            <li><strong>Reports.</strong> The text you attach to a report, and your comment, are kept for 180 days.</li>
         </ul>
     </div>
 
     <div class="section">
-        <h2>4. Third-Party Services</h2>
-        <p>We use the following third-party services:</p>
+        <h2>4. The Yigly keyboard on iPhone and iPad</h2>
+        <p>The keyboard works without "Allow Full Access": typing, Tibetan and English suggestions, autocorrect and the Tibetan mistake checks all run on your device, and nothing you type is sent to us.</p>
+        <p>"Allow Full Access" is needed for the Yigly panel (Review, Rewrite, Humanize, Translate), for your keyboard settings, for key sounds and haptics, and for clipboard history. iOS warns that a keyboard with Full Access can send what you type to its developer. This is what Yigly does with it:</p>
         <ul>
-            <li><strong>Firebase (Google):</strong> Authentication, Firestore database, Analytics, Cloud Messaging</li>
-            <li><strong>Google Gemini API:</strong> AI-powered text processing for grammar and translation</li>
-        </ul>
-        <p>These services have their own privacy policies and data handling practices. We ensure they comply with applicable data protection laws.</p>
-    </div>
-
-    <div class="section">
-        <h2>5. Your Rights and Choices</h2>
-        <p>You have the right to:</p>
-        <ul>
-            <li> <strong>Disable Accessibility Service:</strong> You can disable our accessibility service at any time in your device settings</li>
-            <li> <strong>Delete Your Account:</strong> You can request deletion of your account and all associated data</li>
-            <li> <strong>Export Your Data:</strong> You can request a copy of your data</li>
-            <li> <strong>Opt-Out of Analytics:</strong> You can disable analytics in app settings</li>
+            <li>While you are signed in, online and "Show mistakes as I type" is on (it is on by default; turn it off in Settings), the text you write with the keyboard, and the mistakes found, are sent to Yigly to check it, to improve the service and to keep it safe. Yigly keeps it. When you are signed out, Tibetan mistakes are still shown on your device and nothing is sent.</li>
+            <li>The Yigly panel (Review, Rewrite, Humanize, Translate) sends the text in the field, or your selection, to our server and to our AI provider when you use it. This happens also when "Show mistakes as I type" is off.</li>
+            <li>Fields that apps mark as passwords, codes, card details, email addresses, web addresses or numbers are never checked or sent. iOS itself replaces third-party keyboards in secure fields. Do not type secrets into ordinary text boxes.</li>
+            <li>Clipboard history stays on your device. It holds what you copied in the last hour and the items you pinned, skips items a password manager marks as concealed, is not read in password, code, card or PIN fields, and is deleted when you sign out. You can turn it off in Settings.</li>
+            <li>The keyboard sends text only as described here, and we do not use it for advertising.</li>
         </ul>
     </div>
 
     <div class="section">
-        <h2>6. Children's Privacy</h2>
-        <p>Yigly Checker is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided us with personal information, please contact us immediately.</p>
+        <h2>5. Android: Accessibility Service disclosure</h2>
+        <div class="highlight">
+            The Yigly app on Android can use the Android Accessibility Service to show suggestions while you type in other apps. It is off until you turn it on, and you can turn it off at any time in your device settings.
+        </div>
+        <ul>
+            <li><strong>What it reads:</strong> the text in the text field you are typing in and which field is active, so Yigly can offer suggestions and write the corrected text back. Text is sent for checking only when you use the feature.</li>
+            <li><strong>What it does not read:</strong> passwords, credit card details, your photos, videos or files, or your notifications and messages.</li>
+            <li>Text sent for checking is handled as described in sections 2 and 3.</li>
+        </ul>
+        <p>On Android, if "Help improve the app" is on, usage events go to Google Firebase Analytics and Amplitude and crash reports go to Firebase Crashlytics. They carry an internal account ID, never your name, email or text.</p>
     </div>
 
     <div class="section">
-        <h2>7. Changes to This Privacy Policy</h2>
-        <p>We may update this privacy policy from time to time. We will notify you of any changes by:</p>
+        <h2>6. How long we keep data</h2>
+        <table>
+            <tr><th>Data</th><th>How long</th></tr>
+            <tr><td>Account, documents, dictionary, tones, preferences, profile</td><td>Until you delete them or your account.</td></tr>
+            <tr><td>Text you write with Yigly and its results, while you are signed in</td><td>Until you delete your account.</td></tr>
+            <tr><td>Reported text and comments</td><td>180 days. The rating and the account link stay until you delete your account.</td></tr>
+            <tr><td>Usage events (no text)</td><td>About 13 months (400 days).</td></tr>
+            <tr><td>Subscription records at RevenueCat</td><td>Until you delete your account. Your subscription itself keeps running until you cancel it with Apple or Google.</td></tr>
+            <tr><td>Results held for speed</td><td>6 hours.</td></tr>
+            <tr><td>Records of administrator actions on accounts</td><td>2 years.</td></tr>
+            <tr><td>Clipboard history (on your device)</td><td>Items older than an hour are dropped. Pinned items stay until you remove them or sign out.</td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>7. Who else handles your data</h2>
+        <p>We do not sell your data. We share it only with companies that run parts of Yigly for us, and only as needed for that:</p>
         <ul>
-            <li>Posting the new privacy policy on this page</li>
-            <li>Updating the "Last Updated" date at the top of this policy</li>
-            <li>Sending you an in-app notification for significant changes</li>
+            <li>Google: Firebase Authentication, Cloud Firestore, Google Cloud (including BigQuery for analytics and the encrypted safety copy), and Gemini for AI.</li>
+            <li>OpenRouter, and the model hosts it routes to, for AI.</li>
+            <li>Heroku and Upstash, which run our server and its short-term cache, and Netlify, which hosts our website.</li>
+            <li>RevenueCat, for subscriptions; Apple, for payments and the App Store.</li>
+            <li>The authorities, if the law requires it or to protect people's safety.</li>
+        </ul>
+        <p>These companies may process data in countries other than yours, including the United States.</p>
+    </div>
+
+    <div class="section">
+        <h2>8. Security</h2>
+        <ul>
+            <li>All data is encrypted in transit (TLS).</li>
+            <li>Stored request text is encrypted, and the key is held separately from the data.</li>
+            <li>On iPhone, your sign-in is kept in the iOS Keychain, shared only between the Yigly app and its keyboard.</li>
+            <li>Access to our systems is limited to the people who need it.</li>
+        </ul>
+        <p>No system is perfectly secure, but we work to protect your data and fix problems quickly.</p>
+    </div>
+
+    <div class="section">
+        <h2>9. Your choices and rights</h2>
+        <ul>
+            <li><strong>Delete your account.</strong> In the app: Settings &gt; Delete account, or Profile &amp; plan &gt; Privacy and data &gt; Delete account. Or sign in at <a href="https://yigly.app/delete-account">yigly.app/delete-account</a>. Type DELETE and confirm. This deletes your account, documents, dictionary, preferences, profile and plan record, and your RevenueCat customer. It cannot be undone. A subscription bought with Apple or Google keeps running until you cancel it in your Apple ID or Google Play settings.</li>
+            <li><strong>Turn off Help improve Yigly and Help improve the app</strong>, in the app or on the website, under Privacy and data.</li>
+            <li><strong>Get a copy, correct or object.</strong> Email us and we will respond within 30 days. If you live in the European Economic Area, the United Kingdom, California or another place with privacy laws, you may have rights to access, correct, delete, restrict or move your data and to object to how we use it.</li>
+            <li><strong>Keyboard photo.</strong> If you pick a photo for your keyboard theme, it is resized and kept on your device. It is not uploaded.</li>
         </ul>
     </div>
 
     <div class="section">
-        <h2>8. Your Consent</h2>
-        <p>By using Yigly Checker, you acknowledge that you have read, understood, and agree to this privacy policy, including our use of the Accessibility Service and AI-powered text processing.</p>
+        <h2>10. Children</h2>
+        <p>Yigly Checker is not intended for children under 13, and we do not knowingly collect their personal information. If you are a parent or guardian and think a child has given us information, contact us and we will delete it. For people under 18, Help improve Yigly is always off and usage events are not linked to the account.</p>
+    </div>
+
+    <div class="section">
+        <h2>11. Legal basis (GDPR)</h2>
+        <p>For people in the European Economic Area and the United Kingdom, we process your data because it is needed to provide the service you asked for (contract), because you agreed (consent: Help improve settings, Full Access on iPhone, the Accessibility Service on Android), and for our legitimate interests in keeping Yigly secure and working. You may withdraw consent at any time by turning the setting off.</p>
+    </div>
+
+    <div class="section">
+        <h2>12. Changes to this policy</h2>
+        <p>If we change this policy we will post the new version here and update the date at the top. For changes that matter, we will also tell you in the app.</p>
     </div>
 
     <div class="contact">
-        <h2>9. Contact Us</h2>
-        <p>If you have any questions, concerns, or requests regarding this privacy policy or our data practices, please contact us:</p>
-        <ul>
-            <li><strong>Email:</strong> <a href="mailto:support@kharagedition.com">support@kharagedition.com</a></li>
-            <li><strong>Website:</strong> <a href="https://kharagedition.com">https://kharagedition.com</a></li>
-            <li><strong>GitHub:</strong> <a href="https://github.com/kharagedition">https://github.com/kharagedition</a></li>
-        </ul>
-
-        <h3>Data Deletion Request</h3>
-        <p>To request deletion of your account and data, please email us at <strong>support@kharagedition.com</strong> with the subject line "Data Deletion Request" and include your registered email address.</p>
+        <h2 style="margin-top:0">13. Contact us</h2>
+        <p>Email: <a href="mailto:support@kharagedition.com">support@kharagedition.com</a><br>
+        Website: <a href="https://kharagedition.com">https://kharagedition.com</a></p>
+        <p>To ask for your data or its deletion, email us from the address of your account with the subject "Data request".</p>
     </div>
 
-    <div class="section">
-        <h2>10. Legal Basis for Processing (GDPR)</h2>
-        <p>For users in the European Union, we process your data based on:</p>
-        <ul>
-            <li><strong>Contractual Necessity:</strong> To provide the writing assistance services you've requested</li>
-            <li><strong>Consent:</strong> Your explicit consent when enabling the accessibility service</li>
-            <li><strong>Legitimate Interest:</strong> To improve our services and prevent abuse</li>
-        </ul>
-    </div>
-
-    <div class="update">
-        <strong> Recent Updates:</strong><br>
-        • Added detailed Accessibility Service disclosure (February 2026)<br>
-        • Clarified AI processing and data retention policies (February 2026)<br>
-        • Added user rights and contact information (February 2026)
-    </div>
-
-    <footer style="margin-top: 50px; padding-top: 20px; border-top: 1px solid #ddd; text-align: center; color: #666;">
-        <p>© 2026 Kharag Edition. All rights reserved.</p>
-        <p>This privacy policy is legally binding and governs your use of Yigly Checker.</p>
-    </footer>
+    <p class="effective-date">&copy; 2026 Kharag Edition. All rights reserved.</p>
 </body>
 </html>
