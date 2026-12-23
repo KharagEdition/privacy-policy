@@ -109,6 +109,7 @@
             <li><strong>Help improve Yigly.</strong> Only text that Yigly checks while this setting is on is used to train and evaluate AI. It starts on for adults (18 and over) and is always off for people under 18. Find it in the app, in Profile &amp; plan under Privacy and data. Turning it off stops this for new checks. It does not remove text already stored; delete your account to remove it.</li>
             <li><strong>Help improve the app.</strong> When on, usage events carry your account ID and details such as age group and country. When off, or if you are under 18, they are stored without anything that links them to you.</li>
             <li><strong>Reports.</strong> The text you attach to a report, and your comment, are kept for 180 days.</li>
+            <li><strong>Saved answers.</strong> When our AI gives the same answer to the same text three times, signed in or not, Yigly saves that answer, encrypted, and gives it straight away the next time anyone checks or translates the exact same text. A saved answer is not linked to any account, so deleting your account does not remove it. It is deleted 30 days after it was last used. If you give an answer a thumbs down, it is no longer given out and is kept until a person on our team reviews it. To let only you report an answer, we keep for 30 days which saved answers each of your requests used, with a coded form of your account ID that cannot be turned back into it without our server key.</li>
         </ul>
     </div>
 
@@ -148,6 +149,7 @@
             <tr><td>Usage events (no text)</td><td>About 13 months (400 days).</td></tr>
             <tr><td>Subscription records at RevenueCat</td><td>Until you delete your account. Your subscription itself keeps running until you cancel it with Apple or Google.</td></tr>
             <tr><td>Results held for speed</td><td>6 hours.</td></tr>
+            <tr><td>Saved answers (section 3)</td><td>30 days after last use. An answer reported with a thumbs down is kept until a person reviews it.</td></tr>
             <tr><td>Records of administrator actions on accounts</td><td>2 years.</td></tr>
             <tr><td>Clipboard history (on your device)</td><td>Items older than an hour are dropped. Pinned items stay until you remove them or sign out.</td></tr>
         </table>
@@ -159,7 +161,7 @@
         <ul>
             <li>Google: Firebase Authentication, Cloud Firestore, Google Cloud (including BigQuery for analytics and the encrypted safety copy), and Gemini for AI.</li>
             <li>OpenRouter, and the model hosts it routes to, for AI.</li>
-            <li>Heroku and Upstash, which run our server and its short-term cache, and Netlify, which hosts our website.</li>
+            <li>Heroku, which runs our server, and Netlify, which hosts our website. Saved answers are stored in Cloud Firestore (Google).</li>
             <li>RevenueCat, for subscriptions; Apple, for payments and the App Store.</li>
             <li>The authorities, if the law requires it or to protect people's safety.</li>
         </ul>
