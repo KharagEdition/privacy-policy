@@ -58,7 +58,7 @@
 
 <header>
   <h1>Privacy Policy — RangJong</h1>
-  <p class="sub">Effective 5 August 2026 · RangJong (Learn Tibetan), by Kunchok Tashi / Kharag Edition</p>
+  <p class="sub">Effective 26 December 2026 · RangJong (Learn Tibetan), by Kunchok Tashi / Kharag Edition</p>
 </header>
 
 <p>This policy explains what RangJong collects, why, who it is shared with, and
@@ -70,28 +70,36 @@ operating as Kharag Edition.</p>
   <strong>The short version.</strong> You need an account to use RangJong, so we
   store your email, your profile and your learning progress. We use Google
   Firebase for analytics, crash reports and notifications, RevenueCat for
-  subscriptions, and Google AdMob to show ads to users who are not subscribed.
+  subscriptions, and Google AdMob to show ads. A subscription removes the ads
+  between lessons.
   <strong>We do not track you across other companies' apps and websites, and we
-  do not sell your personal data.</strong> You can delete your account and all
-  the data attached to it from inside the app at any time.
+  do not sell your personal data.</strong> You can delete your account and its
+  data from our servers at any time, inside the app or by email:
+  <a href="#delete-account">Delete your RangJong account</a>.
 </div>
 
 <h2>1. Information we collect</h2>
 
 <h3>Information you give us</h3>
 <ul>
-  <li><strong>Account details</strong> — your email address and password when you
-      sign up. If you use Sign in with Apple or Google Sign-In instead, we
+  <li><strong>Account details</strong> — your email address or phone number, and a
+      password, when you sign up. If you use Sign in with Apple or Google Sign-In instead, we
       receive the email address and name that service returns. Passwords are
       never stored in readable form.</li>
-  <li><strong>Profile information</strong> — display name, chosen avatar, and the
-      optional details you can fill in on the profile screen (such as your
-      heritage and your reason for learning Tibetan).</li>
+  <li><strong>Profile information</strong> — display name, username, chosen avatar,
+      and the optional details you can fill in on the profile screen (such as
+      your Tibetan name, phone number, native language, heritage and your reason
+      for learning Tibetan). What you write under heritage may say something
+      about your ethnic background; you can leave it empty.</li>
   <li><strong>Profile photo</strong> — if you choose to upload one, the app reads
       the single image you select from your photo library and uploads it to our
-      servers. The app never browses, scans or uploads any other photo.</li>
+      servers. The app never browses, scans or uploads any other photo.
+      If you sign in with Google, we may receive your Google profile picture. You
+      can remove it.</li>
   <li><strong>Support messages</strong> — anything you send us through the
-      in-app feedback form.</li>
+      in-app feedback form, including the screenshot if one is attached.</li>
+  <li><strong>Invites</strong> — if you use someone's invite code, we store which
+      account invited you, the code and the date.</li>
 </ul>
 
 <h3>Information created as you use the app</h3>
@@ -110,7 +118,9 @@ operating as Kharag Edition.</p>
   <li><strong>Usage and diagnostics</strong> — screens visited, features used,
       time spent, approximate session length, app version, device model,
       operating system version, language, IP address, and crash reports
-      including stack traces.</li>
+      including stack traces. These are stored with your account's random number.
+      Google Firebase Analytics uses the IP address to estimate your approximate
+      location. We also store your time zone.</li>
   <li><strong>Device identifiers</strong> — a Firebase installation ID, a push
       notification token, and an advertising identifier used by AdMob to deliver
       and cap ads.</li>
@@ -127,7 +137,7 @@ operating as Kharag Edition.</p>
     <tr><td>Unlock paid features and restore purchases</td><td>Purchases, account identifier</td></tr>
     <tr><td>Send lesson reminders and announcements</td><td>Push notification token</td></tr>
     <tr><td>Fix crashes and improve the app</td><td>Usage and diagnostics</td></tr>
-    <tr><td>Show and limit the frequency of ads</td><td>Advertising identifier, approximate location from IP</td></tr>
+    <tr><td>Show and limit the frequency of ads</td><td>Advertising identifier, approximate location from IP, ad and app use, diagnostics</td></tr>
   </tbody>
 </table>
 </div>
@@ -139,7 +149,8 @@ functions on our behalf. Each has its own privacy policy.</p>
   <li><a href="https://firebase.google.com/support/privacy" rel="noopener">Google Firebase</a>
       — Authentication, Analytics, Crashlytics and Cloud Messaging.</li>
   <li><a href="https://policies.google.com/privacy" rel="noopener">Google AdMob</a>
-      and Google Play Services — advertising and platform services.</li>
+      and Google Play Services — advertising and platform services. Google also
+      uses this data for its own advertising, analytics and fraud prevention.</li>
   <li><a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat</a>
       — subscription and purchase management. Receives an app-specific user
       identifier and your purchase history.</li>
@@ -147,6 +158,9 @@ functions on our behalf. Each has its own privacy policy.</p>
       <a href="https://policies.google.com/privacy" rel="noopener">Google</a>
       — payment processing and, if you use them, Sign in with Apple / Google
       Sign-In.</li>
+  <li>Sentry (server error reports), Amazon SES (email), Cloudflare (photos and
+      screenshots), Fly.io (servers), Neon (account database) and Upstash
+      (short-term server memory).</li>
 </ul>
 <p>We do not sell your personal data, and we do not share it with data brokers.</p>
 
@@ -158,7 +172,8 @@ Tracking Transparency prompt is therefore not shown and the IDFA is not used for
 cross-app tracking.</p>
 <p>Where the GDPR applies, Google's User Messaging Platform asks for your consent
 before personalised ads are requested, and you can change that choice at any time
-from the ad privacy option in the app. A subscription removes ads entirely.</p>
+from the ad privacy option in the app. A subscription removes the ads between
+lessons. You can still choose to watch a video ad for a reward.</p>
 
 <h2>5. Children</h2>
 <p>RangJong is not directed at children under 13, and we do not knowingly collect
@@ -174,16 +189,17 @@ including Google Cloud/Firebase and our application backend at
 region, this may involve transfer to and storage in countries outside your own,
 including the United States.</p>
 <p>We keep your account data for as long as your account exists. When you delete
-your account, the account and the personal data attached to it are removed from
-our systems. Backups and provider logs may retain copies for a short period
+your account, the account and its data are removed from our servers; what stays
+is listed under <a href="#delete-account">Delete your RangJong account</a>. Backups and provider logs may retain copies for a short period
 before being overwritten. Aggregated statistics that can no longer identify you
 may be kept.</p>
 
 <h2>7. Your choices and rights</h2>
 <ul>
   <li><strong>Delete your account, in the app.</strong> Go to
-      <em>Profile → Settings → Delete account</em>. This removes your account and
-      the personal data attached to it. It cannot be undone.</li>
+      <em>You → Settings (gear) → Profile → Delete account</em>. This deletes your
+      account and its data from our servers. It cannot be undone. Without the app:
+      see <a href="#delete-account">Delete your RangJong account</a>.</li>
   <li><strong>Edit your information</strong> at any time from the profile screen.</li>
   <li><strong>Control your visibility</strong> with the public profile,
       leaderboard and friend request toggles in Settings.</li>
@@ -197,6 +213,24 @@ may be kept.</p>
 <p>Depending on where you live, you may have additional rights under the GDPR,
 the UK GDPR, or state privacy laws such as the CCPA. We honour these requests
 regardless of where you live.</p>
+
+<h2 id="delete-account">Delete your RangJong account</h2>
+<p><strong>In the app:</strong> You → Settings (gear) → Profile → Delete account.
+This deletes your account and its data. It cannot be undone.</p>
+<p><strong>Without the app:</strong> write to
+<a href="mailto:developer.kharag@gmail.com?subject=Delete%20my%20RangJong%20account">developer.kharag@gmail.com</a>
+with the subject "Delete my RangJong account". Write from the email address of
+your account, or tell us the phone number you signed up with. We may ask you to
+prove that the account is yours. We reply within 30 days.</p>
+<p><strong>Before you delete:</strong> a subscription is not cancelled by this.
+Cancel it in your Apple or Google account.</p>
+<p><strong>Deleted:</strong> your profile, photo, phone number, email address,
+learning progress, feedback and purchase records on our servers.</p>
+<p><strong>What stays:</strong> one line with the random number of the account and
+the date, so that late messages from the stores are not saved again. Usage
+statistics at Google, crash and error reports at Google (Crashlytics) and Sentry,
+and purchase records at RevenueCat, all stored under that random number, are kept
+as long as the settings there say. Backups and logs keep copies for a short time.</p>
 
 <h2>8. Security</h2>
 <p>Traffic between the app and our servers is encrypted in transit. Sign-in
